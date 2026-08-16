@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background: #050303;
+  color: #d8d0c8;
+  font-family: 'Special Elite', 'Courier New', monospace;
+  overflow: hidden;
+}
+
+button {
+  font-family: inherit;
+}
